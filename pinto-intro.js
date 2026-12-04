@@ -25,42 +25,42 @@
 html.pl-hold{overflow:hidden}
 #pl-intro{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;background:#000;
 -webkit-mask-image:radial-gradient(circle at 50% 50%,transparent var(--r,-20%),#000 calc(var(--r,-20%) + 18%));mask-image:radial-gradient(circle at 50% 50%,transparent var(--r,-20%),#000 calc(var(--r,-20%) + 18%));animation:plBg .35s ease backwards}
-#pl-intro.go{animation:plIris 1.05s cubic-bezier(.65,0,.35,1) 3.2s forwards}
+#pl-intro.pl-go{animation:plIris 1.05s cubic-bezier(.65,0,.35,1) 3.2s forwards}
 #pl-intro:before{content:"";position:absolute;inset:0;opacity:0;background:linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px) 0 0/64px 64px;-webkit-mask-image:radial-gradient(circle,#000,transparent 62%);mask-image:radial-gradient(circle,#000,transparent 62%)}
-#pl-intro.go:before{animation:plFade 1.2s ease .1s forwards}
+#pl-intro.pl-go:before{animation:plFade 1.2s ease .1s forwards}
 #pl-intro:after{content:"";position:absolute;left:0;right:0;top:-2px;height:1px;opacity:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);box-shadow:0 0 28px 2px rgba(255,255,255,.25)}
-#pl-intro.go:after{animation:plScan 2.1s cubic-bezier(.5,0,.3,1) .1s}
+#pl-intro.pl-go:after{animation:plScan 2.1s cubic-bezier(.5,0,.3,1) .1s}
 .pl-glow{position:absolute;width:76vmin;height:76vmin;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.17),rgba(170,175,190,.05) 50%,transparent 68%);opacity:0}
-.go .pl-glow{animation:plGlow 3.4s ease both}
+.pl-go .pl-glow{animation:plGlow 3.4s ease both}
 .pl-cv{position:absolute;inset:0;width:100%;height:100%}
 .pl-c{position:absolute;width:20px;height:20px;border:0 solid rgba(255,255,255,.38);opacity:0}
 .pl-c.a{top:5vmin;left:5vmin;border-width:1px 0 0 1px}.pl-c.b{top:5vmin;right:5vmin;border-width:1px 1px 0 0}.pl-c.c{bottom:5vmin;left:5vmin;border-width:0 0 1px 1px}.pl-c.d{bottom:5vmin;right:5vmin;border-width:0 1px 1px 0}
-.go .pl-c{animation:plCorner .9s cubic-bezier(.2,.8,.2,1) .15s forwards,plFadeOut .5s ease 3.05s forwards}
+.pl-go .pl-c{animation:plCorner .9s cubic-bezier(.2,.8,.2,1) .15s forwards,plFadeOut .5s ease 3.05s forwards}
 .pl-foot{position:absolute;left:calc(5vmin + 38px);right:calc(5vmin + 38px);bottom:calc(5vmin + 2px);display:flex;justify-content:space-between;align-items:center;font:500 11px/1 Inter,system-ui,sans-serif;letter-spacing:.22em;color:#8b8b93;opacity:0}
-.go .pl-foot{animation:plFoot .6s ease .2s forwards,plFadeOut .5s ease 3.05s forwards}
+.pl-go .pl-foot{animation:plFoot .6s ease .2s forwards,plFadeOut .5s ease 3.05s forwards}
 .pl-count{font-variant-numeric:tabular-nums;color:#d4d4d8;letter-spacing:.12em}
 .pl-bar{position:absolute;display:block;left:0;right:0;bottom:-15px;height:1px;background:rgba(255,255,255,.12)}
 .pl-bar u{display:block;height:100%;background:linear-gradient(90deg,transparent,#fff);box-shadow:0 0 12px #fff;transform-origin:left;transform:scaleX(0)}
 .pl-lock{position:relative;display:flex;flex-direction:column;align-items:center;gap:22px}
-.go .pl-lock{animation:plOut .75s ease 3.05s forwards}
+.pl-go .pl-lock{animation:plOut .75s ease 3.05s forwards}
 .pl-word{position:relative;display:flex;font:600 clamp(64px,13vw,134px)/1 "Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.05em}
 .pl-word i{font-style:normal;color:transparent;opacity:0;background:linear-gradient(105deg,transparent 42%,rgba(255,255,255,.95) 50%,transparent 58%) -150% 0/250% 100% no-repeat,linear-gradient(180deg,#fff,#6f6f76);-webkit-background-clip:text;background-clip:text}
-.go .pl-word i{animation:plLetter 1.05s cubic-bezier(.2,.8,.2,1) calc(1.45s + var(--i)*.09s) forwards,plShine 1.1s ease calc(2.15s + var(--i)*.07s) forwards}
+.pl-go .pl-word i{animation:plLetter 1.05s cubic-bezier(.2,.8,.2,1) calc(1.45s + var(--i)*.09s) forwards,plShine 1.1s ease calc(2.15s + var(--i)*.07s) forwards}
 .pl-star{position:absolute;right:-.3em;top:-.1em;width:.34em;height:.34em;background:linear-gradient(135deg,#fff,#8c8c94);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);opacity:0}
-.go .pl-star{animation:plStar 1.0s ease 1.85s forwards,plTwinkle 1.8s ease-in-out 2.85s infinite}
+.pl-go .pl-star{animation:plStar 1.0s ease 1.85s forwards,plTwinkle 1.8s ease-in-out 2.85s infinite}
 .pl-rings{position:absolute;inset:0;pointer-events:none;perspective:1000px;opacity:0}
-.go .pl-rings{animation:plRingIn 1s ease 1.8s forwards}
+.pl-go .pl-rings{animation:plRingIn 1s ease 1.8s forwards}
 .pl-rings b{position:absolute;left:50%;top:50%;width:132%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.28);transform:translate(-50%,-50%) rotateX(72deg);animation:plOrbit 14s linear infinite}
 .pl-rings b:before{content:"";position:absolute;top:-3.5px;left:50%;width:7px;height:7px;margin-left:-3.5px;border-radius:50%;background:#fff;box-shadow:0 0 14px #fff}
 .pl-rings b+b{width:104%;border-style:dashed;border-color:rgba(255,255,255,.2);animation-duration:20s;animation-direction:reverse}
 .pl-line{height:1px;width:min(260px,52vw);background:linear-gradient(90deg,transparent,#fff,transparent);transform:scaleX(0)}
-.go .pl-line{animation:plLine 1s cubic-bezier(.6,0,.2,1) 2.0s forwards}
+.pl-go .pl-line{animation:plLine 1s cubic-bezier(.6,0,.2,1) 2.0s forwards}
 .pl-tag{font:500 clamp(12px,1.9vw,17px)/1 Inter,system-ui,sans-serif;color:#cfcfd6;padding-left:.32em;opacity:0;text-shadow:0 0 22px rgba(255,255,255,.45)}
-.go .pl-tag{animation:plTag 1.2s cubic-bezier(.2,.8,.2,1) 2.15s forwards}
+.pl-go .pl-tag{animation:plTag 1.2s cubic-bezier(.2,.8,.2,1) 2.15s forwards}
 /* reduced motion: simple fade */
-#pl-intro.rm{animation:plFade2 .5s ease 1.1s forwards}
-.rm .pl-word i{opacity:1;background:linear-gradient(180deg,#fff,#6f6f76);-webkit-background-clip:text;background-clip:text}
-.rm .pl-star{opacity:1}.rm .pl-line{transform:none}.rm .pl-tag{opacity:.95;letter-spacing:.32em}.rm .pl-glow{opacity:.75}.rm .pl-cv,.rm .pl-c,.rm .pl-foot,.rm .pl-rings{display:none}
+#pl-intro.pl-rm{animation:plFade2 .5s ease 1.1s forwards}
+.pl-rm .pl-word i{opacity:1;background:linear-gradient(180deg,#fff,#6f6f76);-webkit-background-clip:text;background-clip:text}
+.pl-rm .pl-star{opacity:1}.pl-rm .pl-line{transform:none}.pl-rm .pl-tag{opacity:.95;letter-spacing:.32em}.pl-rm .pl-glow{opacity:.75}.pl-rm .pl-cv,.pl-rm .pl-c,.pl-rm .pl-foot,.pl-rm .pl-rings{display:none}
 @keyframes plBg{from{opacity:0}}
 @keyframes plFade{to{opacity:1}}
 @keyframes plFade2{to{opacity:0}}
@@ -95,7 +95,7 @@ html.pl-hold{overflow:hidden}
   const fit = () => { const k = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = innerHeight; cv.width = W * k; cv.height = H * k; ctx.setTransform(k, 0, 0, k, 0, 0); };
   const cleanup = () => { dead = true; removeEventListener('resize', fit); el.remove(); st.remove(); lk.remove(); root.classList.remove('pl-hold'); };
 
-  if (reduce) { el.classList.add('rm'); setTimeout(cleanup, 1800); return; }
+  if (reduce) { el.classList.add('pl-rm'); setTimeout(cleanup, 1800); return; }
 
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const ez = u => u < .5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2;
@@ -128,7 +128,7 @@ html.pl-hold{overflow:hidden}
 
   const start = () => {
     if (dead) return;
-    el.classList.add('go');
+    el.classList.add('pl-go');
     const T0 = performance.now(); setTimeout(cleanup, 4350);
     let P = [];
     try { fit(); addEventListener('resize', fit); P = buildParticles(); } catch (e) { P = []; }
